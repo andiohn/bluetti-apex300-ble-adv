@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "onboarding": {
+        "title": "Bluetti Apex 300 BLE Onboarding",
+        "description": "Enter the Bluetooth MAC address and 16-byte (32-hex-character) AES encryption key for {device_name}.",
+        "data": {
+          "address": "Bluetooth Address (MAC)",
+          "aes_key": "BLE Advertising Encryption Key (Hex)"
+        }
+      }
+    },
+    "error": {
+      "invalid_hex": "Encryption key must be valid hexadecimal characters (0-9, A-F).",
+      "invalid_key_length": "Encryption key must be exactly 16 bytes (32 hex characters)."
+    },
+    "abort": {
+      "already_configured": "This Bluetti Apex 300 device is already configured."
+    }
+  }
+}
