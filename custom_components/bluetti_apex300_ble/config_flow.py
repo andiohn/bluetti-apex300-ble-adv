@@ -5,7 +5,8 @@ import voluptuous as vol
 
 from homeassistant import config_entries
 from homeassistant.components.bluetooth import BluetoothServiceInfoBleak
-from homeassistant.data_flow import FlowResult
+from homeassistant.data_entry_flow import FlowResult
+
 
 from .const import CONF_ADDRESS, CONF_AES_KEY, DOMAIN
 
