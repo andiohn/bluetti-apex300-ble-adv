@@ -1,0 +1,12 @@
+{
+  "domain": "bluetti_apex300_ble",
+  "name": "Bluetti Apex 300 BLE ADV",
+  "codeowners": ["@andiohn"],
+  "config_flow": true,
+  "dependencies": ["bluetooth", "bluetooth_adapters"],
+  "documentation": "https://developer.bluetti.com/doc/?articleId=19872f33ddc3378687decf8b2c0#/doc",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "requirements": ["pycryptodome>=3.20.0"],
+  "version": "1.0.0"
+}
